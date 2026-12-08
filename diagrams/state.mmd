@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Submitted
+    Submitted --> InReview
+    InReview --> Approved
+    InReview --> ChangesRequested
+    InReview --> Rejected

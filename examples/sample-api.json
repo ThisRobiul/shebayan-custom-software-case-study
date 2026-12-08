@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "path": "/v1/decisions",
+  "request": {
+    "request": "REQ-25",
+    "step": "FINANCE",
+    "decision": "approve",
+    "version": 2
+  },
+  "response": {
+    "id": "synthetic-101",
+    "state": "APPROVED",
+    "version": 1
+  },
+  "example": "synthetic"
+}

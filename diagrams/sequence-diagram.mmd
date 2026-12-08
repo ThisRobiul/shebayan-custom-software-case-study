@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor U as Reviewer
+    participant A as Approval workflow engine
+    participant S as Request and decision store
+    U->>A: POST /v1/decisions
+    A->>S: Check scope, key and current state
+    alt First valid write
+        S-->>A: Commit and return APPROVED
+    else Same key and payload
+        S-->>A: Return recorded result
+    else Version or payload conflict
+        S-->>A: Reject update
+    end
+    A-->>U: Record, replay or conflict

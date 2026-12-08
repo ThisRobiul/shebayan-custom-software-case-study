@@ -1,0 +1,32 @@
+erDiagram
+    APPROVAL_REQUEST ||--o{ WORKFLOW_VERSION : relates_to
+    APPROVAL_REQUEST ||--o{ APPROVAL_STEP : relates_to
+    APPROVAL_REQUEST ||--o{ DECISION_EVENT : relates_to
+    APPROVAL_REQUEST {
+        uuid id PK
+        string tenant_id
+        string type_id
+        string requester_id
+        string status
+    }
+    WORKFLOW_VERSION {
+        uuid id PK
+        string approval_request_id
+        string rule_set
+        int version
+        string locked_at
+    }
+    APPROVAL_STEP {
+        uuid id PK
+        string approval_request_id
+        string assignee_id
+        int decision_version
+        string state
+    }
+    DECISION_EVENT {
+        uuid id PK
+        string approval_request_id
+        string step_id
+        string actor_id
+        string reason
+    }
