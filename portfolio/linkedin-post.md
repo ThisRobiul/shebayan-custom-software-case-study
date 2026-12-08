@@ -8,7 +8,7 @@ Custom Software Development Framework — Concept / Architecture Study.
 
 Version the approval route. The study explains how to approved requests retain the exact route under which they were filed and examines this trade-off: A bounded workflow engine handles sequential and parallel approvals without a general scripting platform. Add configurable rule types only when discovery identifies demand.
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-custom-software-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-custom-software-case-study/)
 
 ## বাংলা
 
@@ -16,4 +16,4 @@ Version the approval route. The study explains how to approved requests retain t
 
 প্রজেক্টের অবস্থা: প্রস্তাবিত আর্কিটেকচার।
 
-[Read the case study](https://github.com/ThisRobiul/shebayan-custom-software-case-study)
+[Read the case study](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-custom-software-case-study/)
